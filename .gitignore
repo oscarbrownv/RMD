@@ -1,0 +1,9 @@
+﻿# Arduino build artifacts
+*.hex
+*.elf
+*.eep
+
+# IDE/project files
+.vscode/
+# macOS Finder junk
+.DS_Store
